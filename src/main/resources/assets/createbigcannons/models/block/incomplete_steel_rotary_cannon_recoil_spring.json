@@ -1,0 +1,161 @@
+{
+  "parent": "minecraft:block/block",
+  "texture_size": [
+    32,
+    32
+  ],
+  "textures": {
+    "m": "createbigcannons:block/rotarycannon/steel_rotary_cannon_recoil_spring",
+    "particle": "createbigcannons:block/rotarycannon/steel_rotary_cannon_recoil_spring"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        0,
+        2
+      ],
+      "to": [
+        14,
+        10,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            0,
+            14,
+            6
+          ],
+          "texture": "#m",
+          "rotation": 90
+        },
+        "east": {
+          "uv": [
+            6,
+            0,
+            14,
+            6
+          ],
+          "texture": "#m",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            6,
+            0,
+            14,
+            6
+          ],
+          "texture": "#m",
+          "rotation": 90
+        },
+        "west": {
+          "uv": [
+            6,
+            0,
+            14,
+            6
+          ],
+          "texture": "#m",
+          "rotation": 90
+        },
+        "up": {
+          "uv": [
+            6,
+            0,
+            14,
+            6
+          ],
+          "texture": "#m",
+          "rotation": 90
+        },
+        "down": {
+          "uv": [
+            6,
+            0,
+            14,
+            6
+          ],
+          "texture": "#m",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        10,
+        4
+      ],
+      "to": [
+        12,
+        16,
+        12
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            0,
+            14,
+            6
+          ],
+          "texture": "#m",
+          "rotation": 90
+        },
+        "east": {
+          "uv": [
+            6,
+            0,
+            14,
+            6
+          ],
+          "texture": "#m",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            6,
+            0,
+            14,
+            6
+          ],
+          "texture": "#m",
+          "rotation": 90
+        },
+        "west": {
+          "uv": [
+            6,
+            0,
+            14,
+            6
+          ],
+          "texture": "#m",
+          "rotation": 90
+        },
+        "up": {
+          "uv": [
+            6,
+            0,
+            14,
+            6
+          ],
+          "texture": "#m",
+          "rotation": 90
+        },
+        "down": {
+          "uv": [
+            6,
+            0,
+            14,
+            6
+          ],
+          "texture": "#m",
+          "rotation": 90
+        }
+      }
+    }
+  ]
+}

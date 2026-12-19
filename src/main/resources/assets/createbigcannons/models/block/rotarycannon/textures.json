@@ -1,0 +1,6 @@
+{
+	"parent": "block/block",
+	"textures": {
+		"1": "#material"
+	}
+}

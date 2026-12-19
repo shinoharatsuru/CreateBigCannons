@@ -257,6 +257,7 @@ public class ModGroup {
 				CBCItems.SPRING_WIRE.asStack(),
 
 				CBCItems.BLOCK_ARMOR_INSPECTION_TOOL.asStack()));
+			rbasamoyai.createbigcannons.rotary.index.RotaryCreativeTab.addItems(output);
 		})
 		.build());
 

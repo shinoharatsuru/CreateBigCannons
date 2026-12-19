@@ -55,6 +55,7 @@ public class CreateBigCannonsNeoForge {
 
         CreateBigCannons.REGISTRATE.registerEventListeners(modEventBus);
         CreateBigCannons.init();
+        rbasamoyai.createbigcannons.rotary.RotaryInit.init(modEventBus, mlContext);
         CBCParticleTypes.register();
         PARTICLE_REGISTER.register(modEventBus);
         CBCConfigs.register(mlContext::registerConfig);

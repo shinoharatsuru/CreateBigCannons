@@ -1,0 +1,35 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "createbigcannons:feature",
+      "feature": "rotary_cannon"
+    }
+  ],
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "category": "misc",
+  "key": {
+    "S": {
+      "item": "createbigcannons:steel_screw_lock"
+    },
+    "I": {
+      "item": "createbigcannons:steel_ingot"
+    },
+    "B": {
+      "item": "createbigcannons:steel_autocannon_barrel"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    }
+  },
+  "pattern": [
+    "SIPIS",
+    "IBBBI",
+    "SIPIS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "createbigcannons:steel_rotary_cannon_barrel"
+  },
+  "show_notification": false
+}

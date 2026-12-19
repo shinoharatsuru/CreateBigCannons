@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "createbigcannons:feature",
+      "feature": "saphei"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": {
+      "item": "createbigcannons:shot_balls"
+    },
+    "G": {
+      "tag": "createbigcannons:gunpowder"
+    },
+    "C": {
+      "tag": "c:plates/iron"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "GGG",
+    " C "
+  ],
+  "result": {
+    "count": 2,
+    "id": "createbigcannons:saphei_autocannon_round"
+  }
+}

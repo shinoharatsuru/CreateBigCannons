@@ -19,6 +19,7 @@ public class CBCNetworkNeoForge {
             .executesOn(HandlerThread.MAIN);
 
         registrar.playBidirectional(CBCNeoForgePacket.TYPE, CBCNeoForgePacket.STREAM_CODEC, new MainThreadPayloadHandler<>(CBCNeoForgePacket::handlePacket));
+        rbasamoyai.createbigcannons.rotary.casing.ShiftPayload.register(registrar);
     }
 
 }

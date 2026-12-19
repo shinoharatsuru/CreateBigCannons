@@ -1,0 +1,7 @@
+{
+	"parent": "createbigcannons:block/rotarycannon/textures",
+	"render_type": "minecraft:cutout",
+	"loader": "neoforge:obj",
+	"flip_v": true,
+	"model": "createbigcannons:models/block/rotarycannon/barrel_flanged.obj"
+}

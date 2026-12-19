@@ -1,0 +1,81 @@
+{
+  "parent": "minecraft:block/block",
+  "texture_size": [
+    32,
+    32
+  ],
+  "textures": {
+    "m": "createbigcannons:block/rotarycannon/steel_rotary_cannon_breech",
+    "particle": "createbigcannons:block/rotarycannon/steel_rotary_cannon_breech"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        16,
+        15
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            0,
+            15,
+            7
+          ],
+          "texture": "#m"
+        },
+        "east": {
+          "uv": [
+            7,
+            0,
+            15,
+            7
+          ],
+          "texture": "#m"
+        },
+        "south": {
+          "uv": [
+            7,
+            0,
+            15,
+            7
+          ],
+          "texture": "#m"
+        },
+        "west": {
+          "uv": [
+            7,
+            0,
+            15,
+            7
+          ],
+          "texture": "#m"
+        },
+        "up": {
+          "uv": [
+            7,
+            0,
+            15,
+            7
+          ],
+          "texture": "#m"
+        },
+        "down": {
+          "uv": [
+            7,
+            0,
+            15,
+            7
+          ],
+          "texture": "#m"
+        }
+      }
+    }
+  ]
+}

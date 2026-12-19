@@ -1,6 +1,6 @@
 # Changelog
 
-## [5.11.7] - 2026-06-22
+## [5.11.7] - Unreleased
 
 **Create Big Cannons 5.11.7 brings more fixes, as well as support for Sable 2.0.0.**
 
@@ -10,6 +10,13 @@ Added:
 Fixed:
 - Fixed unfuzed and non-tracer projectile block items not being consumable by schematic printer
 - [Sable] Fixed shell impact compat NoSuchMethodError crash
+
+Fork additions (rotary build, not part of upstream):
+- Steel rotary cannon (breech, recoil spring, barrel) with cast moulds and recipes
+- Casing boxes that collect the spent casings of autocannon breeches, plus a small casing box API for other mods
+- SAPHEI autocannon round and SAPHEI big shell (explosion like AP, burning and heat that depend on distance and line of sight, fire shockwave visuals)
+- Server config `createbigcannons-rotary-server.toml` with on/off switches only (`enableRotaryCannon`, `enableCasingBoxes`, `enableSaphei`) and `debug.enableDebugLog`
+- Includes the fuzed projectile item component fix for Create 6.0.10 schematic printing
 
 ## [5.11.6] - 2026-06-06
 

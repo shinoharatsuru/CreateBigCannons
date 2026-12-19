@@ -1,0 +1,6 @@
+{
+  "parent": "createbigcannons:block/rotarycannon/breech_item",
+  "textures": {
+    "material": "createbigcannons:block/rotarycannon/steel_rotary_cannon_breech"
+  }
+}

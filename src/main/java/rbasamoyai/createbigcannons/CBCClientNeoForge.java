@@ -40,6 +40,7 @@ public class CBCClientNeoForge {
 
 	public CBCClientNeoForge(IEventBus modEventBus) {
 		CBCBlockPartials.init();
+		rbasamoyai.createbigcannons.rotary.RotaryInit.initClient(modEventBus);
 
 		modEventBus.addListener(CBCClientNeoForge::onClientSetup);
 		modEventBus.addListener(CBCClientNeoForge::onRegisterKeyMappings);

@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "createbigcannons:block/autocannon_ammo_containers/regular",
+      "y": 90
+    },
+    "axis=z": {
+      "model": "createbigcannons:block/autocannon_ammo_containers/regular"
+    }
+  }
+}

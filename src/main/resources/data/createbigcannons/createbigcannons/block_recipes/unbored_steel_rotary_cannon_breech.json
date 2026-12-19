@@ -1,0 +1,8 @@
+{
+  "type": "createbigcannons:cannon_casting",
+  "cast_shape": "createbigcannons:rotary_breech",
+  "fluid": {
+    "tag": "c:molten_steel"
+  },
+  "result": "createbigcannons:unbored_steel_rotary_cannon_breech"
+}

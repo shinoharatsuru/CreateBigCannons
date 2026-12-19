@@ -1,0 +1,17 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "createbigcannons:block/rotary_breech_cast_mould"
+      }
+    },
+    {
+      "apply": {
+        "model": "createbigcannons:block/casting_sand"
+      },
+      "when": {
+        "sand": "true"
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "createbigcannons:block/rotarycannon/barrel_flanged",
+  "textures": {
+    "material": "createbigcannons:block/rotarycannon/steel_rotary_cannon_barrel"
+  }
+}

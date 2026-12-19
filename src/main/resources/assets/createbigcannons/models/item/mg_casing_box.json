@@ -1,0 +1,6 @@
+{
+	"parent": "createbigcannons:block/autocannon_ammo_containers/regular",
+	"textures": {
+		"0": "createbigcannons:block/rotarycannon/casing_box_front_mg"
+	}
+}

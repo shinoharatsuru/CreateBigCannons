@@ -1,0 +1,10 @@
+{
+ "parent": "createbigcannons:block/rotarycannon/textures",
+ "render_type": "minecraft:cutout",
+ "loader": "neoforge:obj",
+ "flip_v": true,
+ "model": "createbigcannons:models/block/rotarycannon/barrel_flanged_shell_s3.obj",
+ "textures": {
+  "material": "createbigcannons:block/rotarycannon/steel_rotary_cannon_barrel"
+ }
+}

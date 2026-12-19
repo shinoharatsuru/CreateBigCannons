@@ -19,7 +19,8 @@
     "client.RPLClientHandlersMixin",
     "client.ScreenEffectRendererMixin",
     "client.SoundEngineMixin",
-    "client.ValueSettingsClientMixin"
+    "client.ValueSettingsClientMixin",
+    "rotary.AutocannonBreechVisualMixin"
   ],
   "mixins": [
     "ContextAwareReloadListenerAccessor",
@@ -53,7 +54,11 @@
     "compat.sable.FuzedProjectileBlockMixin",
     "compat.sable.SableCommonEventsMixin",
     "compat.sable.SubLevelHeatMapManagerMixin",
-    "compat.simulated.SimAssemblyHelperMixin"
+    "compat.simulated.SimAssemblyHelperMixin",
+    "rotary.AbstractAutocannonBreechBlockEntityMixin",
+    "rotary.AbstractContainerMenuMixin",
+    "rotary.AutocannonBreechBlockMixin",
+    "rotary.MountedAutocannonContraptionMixin"
   ],
   "injectors": {
     "defaultRequire": 1

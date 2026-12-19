@@ -1,0 +1,11 @@
+{
+ "parent": "createbigcannons:block/rotarycannon/textures",
+ "render_type": "minecraft:cutout",
+ "loader": "neoforge:obj",
+ "flip_v": true,
+ "shade_quads": false,
+ "model": "createbigcannons:models/block/rotarycannon/heat_step_muzzle.obj",
+ "textures": {
+  "material": "createbigcannons:block/rotarycannon/heat_step_2"
+ }
+}

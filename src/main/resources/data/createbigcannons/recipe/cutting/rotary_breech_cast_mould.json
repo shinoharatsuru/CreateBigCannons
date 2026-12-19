@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "createbigcannons:feature",
+      "feature": "rotary_cannon"
+    }
+  ],
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "tag": "minecraft:logs"
+    }
+  ],
+  "results": [
+    {
+      "id": "createbigcannons:rotary_breech_cast_mould"
+    }
+  ]
+}

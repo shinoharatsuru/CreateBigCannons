@@ -1,6 +1,6 @@
 modLoader = "javafml"
 loaderVersion = "${loader_version_range}"
-issueTrackerURL = "https://github.com/Cannoneers-of-Create/CreateBigCannons/issues"
+issueTrackerURL = "https://github.com/shinoharatsuru/CreateBigCannons/issues"
 license = "${mod_license}"
 
 [[mods]]
@@ -8,10 +8,21 @@ modId = "${mod_id}"
 version = "${mod_version}"
 displayName = "${mod_name}"
 authors = "${mod_author}"
+displayURL = "https://github.com/shinoharatsuru/CreateBigCannons"
 description = """Artillery engineering comes to Create
+
+UNOFFICIAL FORK of Create Big Cannons by the Cannoneers of Create.
+Original project: https://github.com/Cannoneers-of-Create/CreateBigCannons
+This fork: https://github.com/shinoharatsuru/CreateBigCannons
+It REPLACES the original mod (same mod id). Do not install both. Report problems of this fork to the fork's issue page, not to the original authors.
+
+Added in this fork: steel rotary cannon (breech, recoil spring, barrel), casing boxes, SAPHEI autocannon round and SAPHEI big shell, plus the shell fuze item component fix.
+Hobby project, not for commercial use.
+
 Attributions:
 Logo by Milkyfur
 Textures by rbasamoyai, Milkyfur, and LopyLuna
+Rotary cannon concept inspired by CBC Modern Warfare / Neo Warfare (RiftyBoi, BedrockBetter, Brownboy); three-barrel look borrowed from the Three-barrel rotary resource pack by BlackeagleYT.
 """
 logoFile = "icon.png"
 

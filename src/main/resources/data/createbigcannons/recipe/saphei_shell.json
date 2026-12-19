@@ -1,0 +1,39 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "createbigcannons:feature",
+      "feature": "saphei"
+    }
+  ],
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": true,
+  "category": "misc",
+  "key": {
+    "C": {
+      "tag": "c:ingots/cast_iron"
+    },
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "F": {
+      "item": "minecraft:fire_charge"
+    },
+    "T": {
+      "tag": "createbigcannons:high_explosive_materials"
+    },
+    "S": {
+      "tag": "minecraft:wooden_slabs"
+    }
+  },
+  "pattern": [
+    " C ",
+    "IFI",
+    "ITI",
+    " S "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createbigcannons:saphei_shell"
+  },
+  "show_notification": false
+}

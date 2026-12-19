@@ -1,0 +1,11 @@
+{
+ "parent": "createbigcannons:block/rotarycannon/textures",
+ "render_type": "minecraft:translucent",
+ "loader": "neoforge:obj",
+ "flip_v": true,
+ "shade_quads": false,
+ "model": "createbigcannons:models/block/rotarycannon/heat_tube_behind.obj",
+ "textures": {
+  "material": "createbigcannons:block/rotarycannon/heat_9"
+ }
+}
